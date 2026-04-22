@@ -1,11 +1,11 @@
 version: '3'
 services:
   service-a:
-    image: yourdockerhub/service-a:latest
+    image: supriyabhatte/service-a:latest
     ports:
       - "5000:5000"
 
   service-b:
-    image: yourdockerhub/service-b:latest
+    image: supriyabhatte/service-b:latest
     ports:
       - "5001:5001"

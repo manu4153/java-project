@@ -3,15 +3,15 @@ pipeline {
 
     environment {
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-cred')
-        IMAGE_A = "yourdockerhub/service-a"
-        IMAGE_B = "yourdockerhub/service-b"
+        IMAGE_A = "supriyabhatte/service-a"
+        IMAGE_B = "supriyabhatte/service-b"
     }
 
     stages {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/your-repo.git'
+                git 'https://github.com/manu4153/java-project.git'
             }
         }
 
